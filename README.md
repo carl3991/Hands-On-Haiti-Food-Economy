@@ -1,6 +1,6 @@
 # Hands On Haiti Food Economy: Staple Price Modeling & Geospatial Insights
 <br></br>
-Explore the Haiti Food Economy: Live Shiny App & Tableau Story:
+Explore the Haiti Food Economy: Live Streamlit App & Tableau Story:
 
 [Haiti Food Economy - Streamlit App](https://hands-on-haiti-food-economy-7.streamlit.app/)
 
